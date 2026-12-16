@@ -17,6 +17,9 @@
 4. Install dependencies: $ bundle install
 5. Run commands under "Serving the site"
 
+# TODOs
+* Figure out how to include the base_url in a picture reference
+
 # Symbols to replace
 * “ => "
 * ” => "
