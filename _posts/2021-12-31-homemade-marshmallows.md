@@ -24,7 +24,7 @@ _Marshmallows, just in time for winter and hot chocolate!_
 * 1 teaspoon vanilla extract
 
 ## Directions
-1. Dust a 9×9 inch square dish with powdered sugar.
+1. Dust an 8×8 inch square dish with powdered sugar.
 1. In a small or medium sized metal saucepan over medium-high heat, stir together white sugar, corn syrup and 3/4 cup water. Heat to 250 to 265 degrees F.
 1. Remove syrup from heat.
 1. Whisk together remaining 1/2 cup water and gelatin. Remove syrup from heat and whisk gelatin mixture into hot syrup. Set aside.
