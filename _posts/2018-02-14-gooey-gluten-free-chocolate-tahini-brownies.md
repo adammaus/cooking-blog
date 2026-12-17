@@ -16,7 +16,8 @@ tags:
   - vanilla
 ---
 _Try not to eat the whole pan_
-*Makes about 6-9 brownies*
+
+**Makes about 6-9 brownies**
 
 ## Ingredients
 * 3 tbsp corn starch

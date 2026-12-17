@@ -20,7 +20,8 @@ tags:
   - tahini
 ---
 _A nice vegetarian burger with a tasty tahini sauce and cabbage slaw_
-*Makes 5 burgers*
+
+**Makes 5 burgers**
 
 ## Ingredients
 * 2 cups red cabbage, finely sliced

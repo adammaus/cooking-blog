@@ -19,7 +19,8 @@ tags:
   - soy sauce
 ---
 _A delightful way to present kimchi_
-*Makes about 4 servings, serving size: 1 1/2 cups*
+
+**Makes about 4 servings, serving size: 1 1/2 cups**
 
 ## Ingredients
 * 2 tbsp sesame oil, divided
