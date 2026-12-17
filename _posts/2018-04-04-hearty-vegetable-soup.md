@@ -19,7 +19,8 @@ tags:
   - vegetable stock
 ---
 _A hearty vegetable soup for your leftover vegetables_
-*Serves 4-6*
+
+**Serves 4-6**
 
 ## Ingredients
 * 2 tbsp olive oil

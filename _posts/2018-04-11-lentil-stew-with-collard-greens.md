@@ -21,7 +21,8 @@ tags:
   - tomato paste
 ---
 _A tasty stew to share with your friends and family_
-*Serves 4-6*
+
+**Serves 4-6**
 
 ## Ingredients
 * 4 tsp olive oil, divided
