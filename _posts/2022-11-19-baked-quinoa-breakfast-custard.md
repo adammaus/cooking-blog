@@ -2,7 +2,6 @@
 layout: post
 title: Baked Quinoa Breakfast Custard
 date: 2022-11-19T08:31:33-06:00
-permalink: 2022/11/baked-quinoa-breakfast-custard/
 excerpt: A versatile weekend breakfast custard
 tags:
   - chia seeds
