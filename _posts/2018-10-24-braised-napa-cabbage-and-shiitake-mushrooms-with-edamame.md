@@ -16,7 +16,8 @@ tags:
   - yellow bell pepper
 ---
 _A quick stir fry for tonight!_
-*Serves 4, 1 cup portions*
+
+**Serves 4, 1 cup portions**
 
 ## Ingredients
 * 2 cups shiitake mushrooms, sliced

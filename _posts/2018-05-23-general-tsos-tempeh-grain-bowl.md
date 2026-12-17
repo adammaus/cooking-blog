@@ -22,7 +22,8 @@ tags:
   - tomato
 ---
 _Try this unique take on an old favorite_
-*Serves 4*
+
+**Serves 4**
 
 ## Ingredients
 * 2 cups bulgur

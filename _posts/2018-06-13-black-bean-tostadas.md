@@ -21,7 +21,8 @@ tags:
   - white vinegar
 ---
 _A delicious and filling meal_
-*Serves 4, two tostadas*
+
+**Serves 4, two tostadas**
 
 ## Ingredients
 * 1/2 cup water

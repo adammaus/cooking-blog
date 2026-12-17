@@ -17,7 +17,8 @@ tags:
   - peas
 ---
 _This has a great multi-purpose alfredo_
-*Serves 6, about 1 1/2 cups*
+
+**Serves 6, about 1 1/2 cups**
 
 ## Ingredients
 * 4 oz uncooked vegetable noodles
