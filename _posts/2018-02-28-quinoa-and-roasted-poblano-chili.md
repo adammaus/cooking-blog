@@ -22,7 +22,8 @@ tags:
   - zucchini
 ---
 _A hearty vegetarian chili for your next cookoff_
-*Makes about 4 servings, serving size: 1 1/2 cups*
+
+**Makes about 4 servings, serving size: 1 1/2 cups**
 
 ## Ingredients
 * 2 medium poblano peppers, halved

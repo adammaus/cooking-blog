@@ -19,7 +19,8 @@ tags:
   - zucchini
 ---
 _A fun free-form no-bake lasagna to make with your friends and family_
-*Makes 4 servings*
+
+**Makes 4 servings**
 
 ## Ingredients
 * 8 lasagna noodles

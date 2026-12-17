@@ -23,7 +23,8 @@ tags:
   - tilapia
 ---
 _A fun fish sandwich to have with friends and family_
-*Makes about 5 sandwiches*
+
+**Makes about 5 sandwiches**
 
 ## Ingredients
 * 1 lb boneless tilapia fillets

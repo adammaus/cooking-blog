@@ -17,7 +17,8 @@ tags:
   - parmesan cheese
 ---
 _A simple healthy version of alfredo sauce_
-*Makes about 4 servings, serving size: 1 1/2 cups*
+
+**Makes about 4 servings, serving size: 1 1/2 cups**
 
 ## Ingredients
 * 1 tbsp flour
