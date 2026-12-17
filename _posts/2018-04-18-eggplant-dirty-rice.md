@@ -22,7 +22,8 @@ tags:
   - Worcestershire sauce
 ---
 _A great meal to make for leftovers_
-*Makes 10 one cup servings*
+
+**Makes 10 one cup servings**
 
 ## Ingredients
 * 1 1/2 cups rice, uncooked

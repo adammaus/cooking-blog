@@ -16,7 +16,8 @@ tags:
   - tofu
 ---
 _A fast meal for a weeknight_
-*Makes four 1 1/2 cup servings*
+
+**Makes four 1 1/2 cup servings**
 
 ## Ingredients
 * 8 cups water
