@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Mu Shu Spring Rolls
-date: 2024-02-20T12:00:00-06:00
+date: 2024-02-11T08:39:06-06:00
 excerpt: An easy dinner for a weekend night.
 tags:
   - carrots
@@ -45,4 +45,4 @@ _An easy dinner for a weekend night._
 1. Set aside.
 1. Wet spring roll wraps and spoon about 1/4 to 1/3 cup of the Mu Shu into each spring roll, roll up and enjoy. Serve with hoisin sauce, peanut sauce, or any other desired sauce.
 
-![Picture](/cooking-blog/assets/posts/2024-02-11-mu-shu-spring-rolls/picture.jpg)
+![Picture]({{ '/assets/posts/2024-02-11-mu-shu-spring-rolls/picture.jpg' | relative_url }})
