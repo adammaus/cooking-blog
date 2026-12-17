@@ -16,7 +16,8 @@ tags:
   - sugar
 ---
 _A delicious cake-like bread for your St. Patrick's Day_
-*Makes 16 reasonably sized slices*
+
+**Makes 16 reasonably sized slices**
 
 ## Ingredients
 * 4 1/2 cups of flour

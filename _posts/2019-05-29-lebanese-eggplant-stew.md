@@ -19,7 +19,8 @@ tags:
   - zucchini
 ---
 _A filling stew for a spring afternoon_
-*Makes four 1 and 1/2 cup servings*
+
+**Makes four 1 and 1/2 cup servings**
 
 ## Ingredients
 * 1 eggplant, peeled and cut into 1-inch cubes

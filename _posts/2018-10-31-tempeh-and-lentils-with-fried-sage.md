@@ -16,7 +16,8 @@ tags:
   - yellow bell pepper
 ---
 _A delicious use for sage_
-*Makes 6 or more servings*
+
+**Makes 6 or more servings**
 
 ## Ingredients
 * 2 cups dried red lentils

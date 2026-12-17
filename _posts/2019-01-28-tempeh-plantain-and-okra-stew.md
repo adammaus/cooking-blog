@@ -20,7 +20,8 @@ tags:
   - tomato
 ---
 _A warm stew for a cold day_
-*Makes eight 1 and 1/2 cup servings*
+
+**Makes eight 1 and 1/2 cup servings**
 
 ## Ingredients
 * 2 tbsp oil
