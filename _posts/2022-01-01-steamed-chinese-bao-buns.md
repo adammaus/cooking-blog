@@ -10,7 +10,8 @@ tags:
   - yeast
 ---
 _A delightfully soft bready steamed bun_
-*Makes 12 baos*
+
+**Makes 12 baos**
 
 ## Ingredients
 * 2/3 cup warm water

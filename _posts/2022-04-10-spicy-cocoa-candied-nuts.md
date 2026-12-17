@@ -14,7 +14,8 @@ tags:
   - walnuts
 ---
 _Easy and delectable nuts to share at your next party_
-*Makes 4-6 cups*
+
+**Makes 4-6 cups**
 
 ## Ingredients
 * 1 lb walnut halves (or other nuts)

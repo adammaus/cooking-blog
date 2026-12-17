@@ -7,7 +7,8 @@ tags:
   - glutinous rice
 ---
 _How to make sticky rice in a rice cooker steam basket_
-*Makes 2 cups rice*
+
+**Makes 2 cups rice**
 
 ## Ingredients
 * 1 cup Glutinous Rice

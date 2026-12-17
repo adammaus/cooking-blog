@@ -14,7 +14,8 @@ tags:
   - sugar
 ---
 _A quick, easy, and healthy snack_
-*Makes 2-3 cups*
+
+**Makes 2-3 cups**
 
 ## Ingredients
 * 1/4 cup rice vinegar

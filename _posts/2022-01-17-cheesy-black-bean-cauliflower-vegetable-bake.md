@@ -13,7 +13,8 @@ tags:
   - sweet potato
 ---
 _A very easy bake that can use up any old vegetables you have laying around_
-*Makes 8 servings*
+
+**Makes 8 servings**
 
 ## Ingredients
 * 1 lb cauliflower, chopped
