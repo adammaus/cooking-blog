@@ -13,7 +13,8 @@ tags:
   - swiss chard
 ---
 _A delightful light but filling meal_
-*Makes 4 servings*
+
+**Makes 4 servings**
 
 ## Ingredients
 * 2 tbsp olive oil, divided
