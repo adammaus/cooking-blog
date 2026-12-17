@@ -19,7 +19,8 @@ tags:
   - swiss chard
 ---
 _A tasty galette to warm you up on a fall day_
-*Makes 4-8 large slices*
+
+**Makes 4-8 large slices**
 
 ## Ingredients
 * 1 pre-made thin pizza crust

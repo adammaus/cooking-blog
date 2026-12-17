@@ -12,7 +12,8 @@ tags:
   - white sugar
 ---
 _Marshmallows, just in time for winter and hot chocolate!_
-*Makes 8×8 pan of mallows*
+
+**Makes 8×8 pan of mallows**
 
 ## Ingredients
 * 3 tbsp powdered sugar for dusting

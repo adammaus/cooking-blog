@@ -15,7 +15,8 @@ tags:
   - tofu
 ---
 _A spicy way to make fried tofu_
-*Makes 3 portions*
+
+**Makes 3 portions**
 
 ## Ingredients
 * 1 package extra firm tofu, drained

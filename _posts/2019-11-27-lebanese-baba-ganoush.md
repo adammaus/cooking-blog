@@ -12,7 +12,8 @@ tags:
   - tahini
 ---
 _A delicious dip to serve with toasted pita bread_
-*Makes 6 servings*
+
+**Makes 6 servings**
 
 ## Ingredients
 * 1 large eggplant, whole

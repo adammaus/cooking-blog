@@ -10,7 +10,8 @@ tags:
   - olive oil
 ---
 _A very versatile and delicious flatbread._
-*Makes 1 10 inch flatbread*
+
+**Makes 1 10 inch flatbread**
 
 ## Ingredients
 * 1 cup chickpea flour
