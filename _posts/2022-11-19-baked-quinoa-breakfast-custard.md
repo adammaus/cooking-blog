@@ -20,7 +20,8 @@ tags:
   - vanilla
 ---
 _A versatile weekend breakfast custard_
-*Makes 9-12 slices*
+
+**Makes 9-12 slices**
 
 ## Ingredients
 ### Crust
