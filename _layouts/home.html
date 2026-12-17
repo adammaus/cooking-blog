@@ -1,0 +1,25 @@
+---
+layout: default
+---
+
+<div class="home">
+  {{ content }}
+
+  <ul class="post-list recipe-list">
+    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+    {%- for post in site.posts -%}
+    {%- assign picture = post.path | remove_first: "_posts/" | remove: ".md" | prepend: "/assets/posts/" | append: "/picture.jpg" -%}
+    {%- assign has_picture = site.static_files | where: "path", picture | first -%}
+    <li class="recipe-card">
+      {%- if has_picture -%}
+      <a href="{{ post.url | relative_url }}"><img class="recipe-thumb" src="{{ picture | relative_url }}" alt="" loading="lazy"></a>
+      {%- endif -%}
+      <div>
+        <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <span class="post-meta">{{ post.date | date: date_format }}</span>
+        {%- if post.excerpt -%}<p class="recipe-tagline">{{ post.excerpt | strip_html }}</p>{%- endif -%}
+      </div>
+    </li>
+    {%- endfor -%}
+  </ul>
+</div>
