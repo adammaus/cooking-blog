@@ -16,7 +16,8 @@ tags:
   - tofu
 ---
 _An easy dinner for a weekend night._
-*Makes 5-8 rolls*
+
+**Makes 5-8 rolls**
 
 ## Ingredients
 * 2 tbsp sesame oil, divided
