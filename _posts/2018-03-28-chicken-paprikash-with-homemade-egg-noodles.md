@@ -18,7 +18,8 @@ tags:
   - tomato
 ---
 _A hearty meal with Hungarian roots_
-*Serves 4-6*
+
+**Serves 4-6**
 
 ## Chicken Paprikash
 ### Ingredients
