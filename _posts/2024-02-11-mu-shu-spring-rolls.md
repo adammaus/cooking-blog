@@ -4,7 +4,16 @@ title: Mu Shu Spring Rolls
 date: 2024-02-20T12:00:00-06:00
 excerpt: An easy dinner for a weekend night.
 tags:
-  - test
+  - carrots
+  - garlic
+  - ginger
+  - green onions
+  - hoisin sauce
+  - mushrooms
+  - napa cabbage
+  - sesame oil
+  - sugar
+  - tofu
 ---
 _An easy dinner for a weekend night._
 *Makes 5-8 rolls*
