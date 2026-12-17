@@ -8,6 +8,7 @@ tags:
   - black pepper
   - dinner
   - garlic
+  - mozzarella cheese
   - mushrooms
   - olive oil
   - onion
@@ -32,6 +33,7 @@ _A delicious meal that will help save some calories_
 * 1 tsp black pepper
 * 5 oz spinach or salad greens
 * 1/2 cup ricotta cheese
+* 1/2 cup mozzarella cheese
 * 3/4 cup shredded parmesan cheese
 * 1/4 cup basil, coarsely chopped
 
