@@ -24,7 +24,8 @@ tags:
   - tomato
 ---
 _A bright and peppery stew for a cold winter day_
-*Yields 2-3 servings*
+
+**Yields 2-3 servings**
 
 ## Ingredients
 * 2 tbsp canola oil
