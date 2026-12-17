@@ -1,0 +1,4 @@
+---
+tag: "tofu"
+title: "tofu"
+---

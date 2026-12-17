@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<h1 class="post-title">Tag: {{ page.tag }}</h1>
+{%- assign tagged = site.tags[page.tag] | sort: 'date' | reverse -%}
+{%- if tagged.size > 0 %}
+<ul class="post-list">
+  {%- for post in tagged %}
+  <li>
+    <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+    <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+  </li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p>No recipes with this tag yet.</p>
+{%- endif %}
+<p><a href="{{ '/tags/' | relative_url }}">All tags</a></p>

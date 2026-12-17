@@ -4,11 +4,9 @@ title: Tags
 permalink: /tags/
 ---
 {% assign tags = site.tags | sort %}
-{% for tag in tags %}
-<h2 id="{{ tag[0] | slugify }}">{{ tag[0] }}</h2>
-<ul>
-  {% for post in tag[1] %}
-  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-  {% endfor %}
+<ul class="tag-list">
+{%- for tag in tags %}
+  {%- assign tag_slug = tag[0] | slugify %}
+  <li><a href="{{ '/tag/' | append: tag_slug | append: '/' | relative_url }}">{{ tag[0] }}</a> ({{ tag[1].size }})</li>
+{%- endfor %}
 </ul>
-{% endfor %}

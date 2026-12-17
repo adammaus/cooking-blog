@@ -24,6 +24,26 @@ baseurl: "/cooking-blog" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 permalink: /:title/
 
+collections:
+  tag_pages:
+    output: true
+    permalink: /tag/:name/
+
+defaults:
+  - scope:
+      type: tag_pages
+    values:
+      layout: tag
+
+exclude:
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .sass-cache/
+  - .jekyll-cache/
+
 # Build settings
 theme: minima
 
