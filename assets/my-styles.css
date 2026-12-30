@@ -47,3 +47,17 @@
 	margin: 5px 0 0;
 	font-style: italic;
 }
+
+.recipe-search {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 10px 14px;
+	margin-bottom: 20px;
+	font-size: 1.1em;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+.recipe-card[hidden] {
+	display: none;
+}
