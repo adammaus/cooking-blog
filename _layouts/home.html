@@ -5,12 +5,16 @@ layout: default
 <div class="home">
   {{ content }}
 
+  <input type="search" id="recipe-search" class="recipe-search" placeholder="Search recipes or ingredients…" aria-label="Search recipes" autocomplete="off">
+  <p id="recipe-search-empty" class="recipe-search-empty" hidden>No recipes match that search.</p>
+
   <ul class="post-list recipe-list">
     {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
     {%- for post in site.posts -%}
     {%- assign picture = post.path | remove_first: "_posts/" | remove: ".md" | prepend: "/assets/posts/" | append: "/picture.jpg" -%}
     {%- assign has_picture = site.static_files | where: "path", picture | first -%}
-    <li class="recipe-card">
+    {%- capture search_text -%}{{ post.title }} {{ post.excerpt | strip_html }} {{ post.tags | join: " " }}{%- endcapture -%}
+    <li class="recipe-card" data-search="{{ search_text | strip_newlines | downcase | escape }}">
       {%- if has_picture -%}
       <a href="{{ post.url | relative_url }}"><img class="recipe-thumb" src="{{ picture | relative_url }}" alt="" loading="lazy"></a>
       {%- endif -%}
@@ -23,3 +27,22 @@ layout: default
     {%- endfor -%}
   </ul>
 </div>
+
+<script>
+  (function () {
+    var input = document.getElementById('recipe-search');
+    var empty = document.getElementById('recipe-search-empty');
+    var cards = document.querySelectorAll('.recipe-card');
+    input.addEventListener('input', function () {
+      var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      var shown = 0;
+      cards.forEach(function (card) {
+        var text = card.dataset.search;
+        var match = words.every(function (w) { return text.indexOf(w) !== -1; });
+        card.hidden = !match;
+        if (match) shown++;
+      });
+      empty.hidden = shown > 0;
+    });
+  })();
+</script>
